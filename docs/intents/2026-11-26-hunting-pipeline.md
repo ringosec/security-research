@@ -1,7 +1,7 @@
 ---
 slug: hunting-pipeline
 opened: 2026-11-26
-repo: ofri-peretz/security-research
+repo: ringosec/security-research
 ---
 
 **Status:** built 2026-11-26 under the owner's standing autonomy instruction ("full

@@ -3,6 +3,9 @@
 This page lists only disclosed findings: a fix has shipped and the advisory or pull request is public. Reports that are still open live in a private record
 until they reach that point.
 
+This work is Ringo Security's ([ringosec](https://github.com/ringosec)), and new reports are filed in its name. GitHub
+advisories credit a person's account, so the reporter shown on an advisory is Ringo Security's researcher.
+
 ## Advisories
 
 | Project                                                                           | Advisory                                                                                                        | Severity | Fixed in                          | Credit                                  |

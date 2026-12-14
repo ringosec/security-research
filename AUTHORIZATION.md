@@ -50,5 +50,6 @@ A public writeup appears only after a fix ships or that window closes. See the
 This statement takes effect from the commit that introduces it. The authoring commit, made
 under the maintainer's GitHub identity, is its signature.
 
+- Organization: Ringo Security ([ringosec](https://github.com/ringosec))
 - Maintainer: Ofri Peretz
-- Workspace: [ofri-peretz/security-research](https://github.com/ofri-peretz/security-research)
+- Workspace: [ringosec/security-research](https://github.com/ringosec/security-research)
