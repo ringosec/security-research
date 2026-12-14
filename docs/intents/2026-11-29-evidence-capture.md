@@ -1,7 +1,7 @@
 ---
 slug: evidence-capture
 opened: 2026-11-29
-repo: ofri-peretz/security-research
+repo: ringosec/security-research
 ---
 
 **Status:** opened 2026-11-29, second after

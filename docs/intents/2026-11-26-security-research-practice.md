@@ -1,7 +1,7 @@
 ---
 slug: security-research-practice
 opened: 2026-11-26
-repo: ofri-peretz/security-research
+repo: ringosec/security-research
 ---
 
 **Status:** accepted 2026-11-26 · **Next:** spec.md (Design), which needs acceptance before Build
@@ -45,7 +45,7 @@ Nothing in this repo names an open finding, its target, or its class.
   report" for something we produce.
 - **Packages, never services** (PRINCIPLES.md). The report generator ships as an
   npm package/CLI with zero external dependencies. Any paid engagement is
-  services *by us*, not a hosted component.
+  services _by us_, not a hosted component.
 - **Authorized targets only.** We test what a bounty program's scope covers, open
   source we can run locally, or a client system with a signed authorization.
   Every published advisory names the authorization it was found under.

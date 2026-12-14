@@ -1,7 +1,7 @@
 ---
 slug: scout-and-review
 opened: 2026-12-06
-repo: ofri-peretz/security-research
+repo: ringosec/security-research
 ---
 
 **Status:** accepted by the owner 2026-12-06 ("Accept, build it"), with the defaults below: scout and `sr review` for repos

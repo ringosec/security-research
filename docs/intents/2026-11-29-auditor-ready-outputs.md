@@ -1,7 +1,7 @@
 ---
 slug: auditor-ready-outputs
 opened: 2026-11-29
-repo: ofri-peretz/security-research
+repo: ringosec/security-research
 ---
 
 **Status:** opened 2026-11-29. Order chosen by the owner's delegate ("You choose the order"):

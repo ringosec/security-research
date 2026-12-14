@@ -9,7 +9,7 @@ import { CWE, validateCwe } from './validate.mjs';
 
 const ROOT = path.join(import.meta.dirname, '..');
 const PLUGIN = /^eslint-plugin-(.+-security|secure-coding)$/;
-export const SELF_REPO = 'ofri-peretz/security-research';
+export const SELF_REPO = 'ringosec/security-research';
 
 const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 export const loadCves = () =>

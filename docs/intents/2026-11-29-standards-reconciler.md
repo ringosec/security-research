@@ -1,7 +1,7 @@
 ---
 slug: standards-reconciler
 opened: 2026-11-29
-repo: ofri-peretz/security-research
+repo: ringosec/security-research
 ---
 
 # Every rule's CWE, CVSS and CVE claim is checked against MITRE and NVD each week

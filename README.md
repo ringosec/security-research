@@ -1,7 +1,8 @@
 # Security Research
 
-Ofri Peretz's security research workspace: the process, labs and tooling behind coordinated
-vulnerability disclosure work, iterated in public.
+[Ringo Security](https://github.com/ringosec)'s security research workspace: the process, labs and tooling
+behind coordinated vulnerability disclosure work, iterated in public. Every finding, advisory and upstream
+fix from this work is credited to Ringo Security.
 
 ## Contents
 
@@ -19,6 +20,12 @@ disclosure window closes. Nothing in this repository targets a live system. See
 [`AUTHORIZATION.md`](AUTHORIZATION.md) for the research authorization and the boundaries this
 work binds itself to.
 Disclosed findings and the fixes we landed upstream are listed in [`CREDITS.md`](CREDITS.md).
+
+## Sponsorship
+
+Ringo Security is open to sponsorship. Sponsors fund the research and the advisories it sends
+upstream; they get no say over what is found, reported or published, and no early access to
+unreported findings. Write to us through [ringosec](https://github.com/ringosec) to sponsor.
 
 ## License
 

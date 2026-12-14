@@ -1,7 +1,7 @@
 ---
 slug: hunt-factory
 opened: 2026-11-30
-repo: ofri-peretz/security-research
+repo: ringosec/security-research
 ---
 
 **Status:** built 2026-11-30, PR pending. Accepted by the owner 2026-11-30 ("Accept, build it"). Opened the same day at the owner's request: "productizing our security research…
