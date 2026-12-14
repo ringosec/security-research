@@ -24,3 +24,5 @@ advisories credit a person's account, so the reporter shown on an advisory is Ri
 | [miurla/morphic](https://github.com/miurla/morphic)                                       | [#1133](https://github.com/miurla/morphic/pull/1133)                    | Linear-time regex (ReDoS)                     |
 | [CapSoftware/Cap](https://github.com/CapSoftware/Cap)                                     | [#4579](https://github.com/CapSoftware/Cap/pull/4579)                   | Linear-time regex (ReDoS)                     |
 | [nuxt/devtools](https://github.com/nuxt/devtools)                                         | [#1178](https://github.com/nuxt/devtools/pull/1178)                     | Linear-time regex (ReDoS)                     |
+| [rajnandan1/kener](https://github.com/rajnandan1/kener)                                   | [#956](https://github.com/rajnandan1/kener/pull/956)                    | Linear-time regex (ReDoS)                     |
+| [msgbyte/tianji](https://github.com/msgbyte/tianji)                                       | [#300](https://github.com/msgbyte/tianji/pull/300)                      | Linear-time regex (ReDoS)                     |
