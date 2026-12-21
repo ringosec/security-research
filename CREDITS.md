@@ -26,3 +26,4 @@ advisories credit a person's account, so the reporter shown on an advisory is Ri
 | [nuxt/devtools](https://github.com/nuxt/devtools)                                         | [#1178](https://github.com/nuxt/devtools/pull/1178)                     | Linear-time regex (ReDoS)                     |
 | [rajnandan1/kener](https://github.com/rajnandan1/kener)                                   | [#956](https://github.com/rajnandan1/kener/pull/956)                    | Linear-time regex (ReDoS)                     |
 | [msgbyte/tianji](https://github.com/msgbyte/tianji)                                       | [#300](https://github.com/msgbyte/tianji/pull/300)                      | Linear-time regex (ReDoS)                     |
+| [KunMoe/kun-touchgal-next](https://github.com/KunMoe/kun-touchgal-next)                   | [#34](https://github.com/KunMoe/kun-touchgal-next/pull/34)              | Pin the JWT algorithm                         |
