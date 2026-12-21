@@ -19,7 +19,7 @@ pre-commit:
       run: npx --no -- prettier --check --ignore-unknown {staged_files}
     oxlint:
       glob: '*.{js,mjs}'
-      run: npx --no -- oxlint --deny-warnings {staged_files}
+      run: npx --no -- oxlint --deny-warnings --no-error-on-unmatched-pattern {staged_files}
 
 pre-push:
   commands:
