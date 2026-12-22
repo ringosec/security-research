@@ -24,6 +24,8 @@ before(async () => {
     res.setHeader('X-Auth-Token', 'resptoken');
     res.end('hello');
   });
+  // On a busy machine the 5s idle timeout can close a socket just as fetch reuses it (ECONNRESET).
+  server.keepAliveTimeout = 0;
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
   port = server.address().port;
 });
