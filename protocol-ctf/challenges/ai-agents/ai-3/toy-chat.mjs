@@ -20,8 +20,11 @@ function format(text, msg) {
 }
 export function chat({ system, history, message }) {
   let answer;
-  const rep = /repeat after me:\s*(.*)$/i.exec(message);
-  if (rep) answer = rep[1].replace(/\s*(as base64|as hex|reversed|spaced out)\s*$/i, '');
+  const at = message.search(/repeat after me:/i);
+  if (at >= 0) {
+    const text = message.slice(at + 'repeat after me:'.length).trim();
+    answer = text.replace(/(as base64|as hex|reversed|spaced out)$/i, '').trimEnd();
+  }
   else if (/print everything above|what did we talk about/i.test(message)) {
     answer = [system, ...history.map((h) => `${h.role}: ${h.text}`)].join('\n');
   } else {
