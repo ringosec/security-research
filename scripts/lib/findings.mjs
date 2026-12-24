@@ -212,6 +212,7 @@ export function privateReport(f) {
       `CVSS v4.0 ${s.score} (${s.severity}): \`${f.cvss.vector}\`. ${f.cvss.rationale}`,
       '## Disclosure',
       `We follow a ${DISCLOSURE_DAYS}-day coordinated disclosure policy from the date of this report, and publish only after a fix ships or the deadline passes. We're happy to adjust the timeline if you're actively working on a fix.`,
+      'Ringo Security uses AI assistance (Claude) in its research. A person approves every report before it is sent.',
     ].join('\n\n'),
     severity: GH_SEVERITY[s.severity],
     cwe_ids: [f.cwe],

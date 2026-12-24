@@ -122,6 +122,7 @@ test('the private report carries severity, CWE, range and the disclosure policy'
     patched_versions: '1.2.3',
   });
   assert.match(r.description, /90-day coordinated disclosure/);
+  assert.match(r.description, /AI assistance .*A person approves/);
   assert.match(r.description, /CVSS v4\.0 9\.3/);
 });
 
