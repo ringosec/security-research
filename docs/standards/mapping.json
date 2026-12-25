@@ -104,45 +104,9 @@
       "cves": [
         {
           "cve": "CVE-2015-9235",
-          "rule": "jwt-security/no-algorithm-none",
-          "caught": true,
-          "cvss": "9.8 (v3.0)"
-        },
-        {
-          "cve": "CVE-2015-9235",
           "rule": null,
           "caught": false,
           "cvss": "9.8 (v3.0)"
-        },
-        {
-          "cve": "CVE-2017-16026",
-          "rule": null,
-          "caught": false,
-          "cvss": "5.9 (v3.0)"
-        },
-        {
-          "cve": "CVE-2017-16026",
-          "rule": null,
-          "caught": false,
-          "cvss": "5.9 (v3.0)"
-        },
-        {
-          "cve": "CVE-2018-6055",
-          "rule": null,
-          "caught": false,
-          "cvss": "8.8 (v3.0)"
-        },
-        {
-          "cve": "CVE-2024-7340",
-          "rule": "postgresql-security/no-unsafe-query",
-          "caught": true,
-          "cvss": "8.8 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-7340",
-          "rule": "secure-coding/no-sql-injection",
-          "caught": true,
-          "cvss": "8.8 (v3.1)"
         }
       ]
     },
@@ -176,44 +140,7 @@
           "cvss": null
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2017-1000028",
-          "rule": null,
-          "caught": false,
-          "cvss": "7.5 (v3.0)"
-        },
-        {
-          "cve": "CVE-2024-7340",
-          "rule": "postgresql-security/no-unsafe-query",
-          "caught": true,
-          "cvss": "8.8 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-7340",
-          "rule": "secure-coding/no-sql-injection",
-          "caught": true,
-          "cvss": "8.8 (v3.1)"
-        }
-      ]
-    },
-    {
-      "cwe": "CWE-59",
-      "name": "Improper Link Resolution Before File Access",
-      "owasp": [
-        "A01:2025",
-        "A01:2021"
-      ],
-      "top25": false,
-      "rules": [],
-      "cves": [
-        {
-          "cve": "CVE-2017-1002101",
-          "rule": "secure-coding/no-unsafe-deserialization",
-          "caught": true,
-          "cvss": "9.6 (v3.0)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-73",
@@ -273,20 +200,7 @@
           "cvss": 9.8
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2019-10854",
-          "rule": null,
-          "caught": false,
-          "cvss": "8.8 (v3.0)"
-        },
-        {
-          "cve": "CVE-2019-10854",
-          "rule": "mongodb-security/no-unsafe-query",
-          "caught": true,
-          "cvss": "8.8 (v3.0)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-78",
@@ -369,32 +283,7 @@
           "cvss": 6.1
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2018-3717",
-          "rule": null,
-          "caught": false,
-          "cvss": "5.4 (v3.1)"
-        },
-        {
-          "cve": "CVE-2018-3717",
-          "rule": "node-security/no-shell-injection",
-          "caught": true,
-          "cvss": "5.4 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-23645",
-          "rule": "postgresql-security/no-transaction-on-pool",
-          "caught": true,
-          "cvss": "6.1 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-43788",
-          "rule": null,
-          "caught": false,
-          "cvss": "6.1 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-89",
@@ -458,14 +347,7 @@
           "cvss": 9.8
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2022-21664",
-          "rule": null,
-          "caught": false,
-          "cvss": "8.8 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-90",
@@ -505,32 +387,7 @@
           "cvss": 9.8
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2019-7609",
-          "rule": "secure-coding/no-unsafe-deserialization",
-          "caught": "partial",
-          "cvss": "10 (v3.1)"
-        },
-        {
-          "cve": "CVE-2021-23337",
-          "rule": null,
-          "caught": false,
-          "cvss": "7.2 (v3.1)"
-        },
-        {
-          "cve": "CVE-2021-23358",
-          "rule": null,
-          "caught": false,
-          "cvss": "7.2 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-21513",
-          "rule": "vercel-ai-security/no-unsafe-output-handling",
-          "caught": "partial — JS analog detection",
-          "cvss": "8.5 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-95",
@@ -638,26 +495,7 @@
       "owasp": [],
       "top25": true,
       "rules": [],
-      "cves": [
-        {
-          "cve": "CVE-2024-46451",
-          "rule": null,
-          "caught": false,
-          "cvss": "9.8 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-46451",
-          "rule": "vercel-ai-security/no-unsafe-output-handling",
-          "caught": true,
-          "cvss": "9.8 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-46451",
-          "rule": "vercel-ai-security/require-request-timeout",
-          "caught": "partial",
-          "cvss": "9.8 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-121",
@@ -681,20 +519,7 @@
       "owasp": [],
       "top25": true,
       "rules": [],
-      "cves": [
-        {
-          "cve": "CVE-2018-9989",
-          "rule": "postgresql-security/no-hardcoded-credentials",
-          "caught": true,
-          "cvss": "7.5 (v3.1)"
-        },
-        {
-          "cve": "CVE-2018-9989",
-          "rule": "secure-coding/no-hardcoded-credentials",
-          "caught": true,
-          "cvss": "7.5 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-126",
@@ -739,21 +564,6 @@
         }
       ],
       "cves": []
-    },
-    {
-      "cwe": "CWE-185",
-      "name": "Incorrect Regular Expression",
-      "owasp": [],
-      "top25": false,
-      "rules": [],
-      "cves": [
-        {
-          "cve": "CVE-2018-3737",
-          "rule": "node-security/no-ssrf",
-          "caught": true,
-          "cvss": "7.5 (v3.1)"
-        }
-      ]
     },
     {
       "cwe": "CWE-200",
@@ -806,30 +616,6 @@
         }
       ],
       "cves": []
-    },
-    {
-      "cwe": "CWE-201",
-      "name": "Insertion of Sensitive Information Into Sent Data",
-      "owasp": [
-        "A01:2025",
-        "A01:2021"
-      ],
-      "top25": false,
-      "rules": [],
-      "cves": [
-        {
-          "cve": "CVE-2017-16026",
-          "rule": null,
-          "caught": false,
-          "cvss": "5.9 (v3.0)"
-        },
-        {
-          "cve": "CVE-2017-16026",
-          "rule": null,
-          "caught": false,
-          "cvss": "5.9 (v3.0)"
-        }
-      ]
     },
     {
       "cwe": "CWE-208",
@@ -1036,20 +822,7 @@
           "cvss": 7.4
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2019-15604",
-          "rule": "postgresql-security/prevent-double-release",
-          "caught": "partial",
-          "cvss": "7.5 (v3.1)"
-        },
-        {
-          "cve": "CVE-2021-3162",
-          "rule": "secure-coding/no-hardcoded-credentials",
-          "caught": true,
-          "cvss": "7.8 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-306",
@@ -1073,14 +846,7 @@
           "cvss": 7.5
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2022-1388",
-          "rule": "secure-coding/no-hardcoded-credentials",
-          "caught": "partial — would catch the credential, not the routing bug",
-          "cvss": "9.8 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-311",
@@ -1120,20 +886,7 @@
           "cvss": 5.5
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2023-46653",
-          "rule": null,
-          "caught": false,
-          "cvss": "6.5 (v3.1)"
-        },
-        {
-          "cve": "CVE-2023-46653",
-          "rule": null,
-          "caught": false,
-          "cvss": "6.5 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-319",
@@ -1217,14 +970,7 @@
           "cvss": 5.9
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2022-23529",
-          "rule": "jwt-security/no-weak-secret",
-          "caught": true,
-          "cvss": null
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-327",
@@ -1269,12 +1015,6 @@
         }
       ],
       "cves": [
-        {
-          "cve": "CVE-2015-9235",
-          "rule": "jwt-security/no-algorithm-none",
-          "caught": true,
-          "cvss": "9.8 (v3.0)"
-        },
         {
           "cve": "CVE-2015-9235",
           "rule": null,
@@ -1327,24 +1067,6 @@
       ]
     },
     {
-      "cwe": "CWE-331",
-      "name": "Insufficient Entropy",
-      "owasp": [
-        "A04:2025",
-        "A02:2021"
-      ],
-      "top25": false,
-      "rules": [],
-      "cves": [
-        {
-          "cve": "CVE-2018-1000620",
-          "rule": "node-security/no-static-iv",
-          "caught": true,
-          "cvss": "9.8 (v3.1)"
-        }
-      ]
-    },
-    {
       "cwe": "CWE-338",
       "name": "Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
       "owasp": [
@@ -1385,20 +1107,7 @@
           "cvss": 7.5
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2023-37920",
-          "rule": null,
-          "caught": false,
-          "cvss": "9.8 (v3.1)"
-        },
-        {
-          "cve": "CVE-2023-37920",
-          "rule": null,
-          "caught": false,
-          "cvss": "9.8 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-346",
@@ -1450,14 +1159,7 @@
           "cvss": 9.5
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2022-23529",
-          "rule": "jwt-security/no-algorithm-none",
-          "caught": true,
-          "cvss": null
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-348",
@@ -1633,25 +1335,7 @@
       ],
       "cves": [
         {
-          "cve": "CVE-2017-15010",
-          "rule": null,
-          "caught": false,
-          "cvss": "7.5 (v3.0)"
-        },
-        {
           "cve": "CVE-2017-16114",
-          "rule": null,
-          "caught": false,
-          "cvss": "7.5 (v3.0)"
-        },
-        {
-          "cve": "CVE-2018-16487",
-          "rule": "secure-coding/detect-object-injection",
-          "caught": true,
-          "cvss": "5.6 (v3.1)"
-        },
-        {
-          "cve": "CVE-2018-6389",
           "rule": null,
           "caught": false,
           "cvss": "7.5 (v3.0)"
@@ -1661,24 +1345,6 @@
           "rule": null,
           "caught": false,
           "cvss": "9.8 (v3.1)"
-        },
-        {
-          "cve": "CVE-2020-7733",
-          "rule": null,
-          "caught": false,
-          "cvss": "7.5 (v3.1)"
-        },
-        {
-          "cve": "CVE-2020-7733",
-          "rule": "postgresql-security/no-insecure-ssl",
-          "caught": true,
-          "cvss": "7.5 (v3.1)"
-        },
-        {
-          "cve": "CVE-2023-44487",
-          "rule": null,
-          "caught": false,
-          "cvss": "7.5 (v3.1)"
         }
       ]
     },
@@ -1792,14 +1458,7 @@
           "cvss": 7.5
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2019-15605",
-          "rule": "node-security/no-shell-injection",
-          "caught": "partial",
-          "cvss": "9.8 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-459",
@@ -1813,30 +1472,6 @@
         }
       ],
       "cves": []
-    },
-    {
-      "cwe": "CWE-470",
-      "name": "Use of Externally-Controlled Input to Select Classes or Code",
-      "owasp": [
-        "A05:2025",
-        "A03:2021"
-      ],
-      "top25": false,
-      "rules": [],
-      "cves": [
-        {
-          "cve": "CVE-2017-7536",
-          "rule": "postgresql-security/no-unsafe-query",
-          "caught": true,
-          "cvss": "7 (v3.1)"
-        },
-        {
-          "cve": "CVE-2017-7536",
-          "rule": "secure-coding/no-sql-injection",
-          "caught": true,
-          "cvss": "7 (v3.1)"
-        }
-      ]
     },
     {
       "cwe": "CWE-471",
@@ -1934,14 +1569,7 @@
           "cvss": null
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2020-7660",
-          "rule": null,
-          "caught": false,
-          "cvss": "8.1 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-506",
@@ -2053,27 +1681,6 @@
         }
       ],
       "cves": []
-    },
-    {
-      "cwe": "CWE-592",
-      "name": "DEPRECATED: Authentication Bypass Issues",
-      "owasp": [],
-      "top25": false,
-      "rules": [],
-      "cves": [
-        {
-          "cve": "CVE-2017-7536",
-          "rule": "postgresql-security/no-unsafe-query",
-          "caught": true,
-          "cvss": "7 (v3.1)"
-        },
-        {
-          "cve": "CVE-2017-7536",
-          "rule": "secure-coding/no-sql-injection",
-          "caught": true,
-          "cvss": "7 (v3.1)"
-        }
-      ]
     },
     {
       "cwe": "CWE-598",
@@ -2448,20 +2055,7 @@
           "cvss": 6.5
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2018-3737",
-          "rule": "node-security/no-ssrf",
-          "caught": true,
-          "cvss": "7.5 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-27316",
-          "rule": "browser-security/no-innerhtml",
-          "caught": true,
-          "cvss": "7.5 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-778",
@@ -2768,38 +2362,7 @@
           "cvss": 9.1
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2017-16614",
-          "rule": "express-security/require-helmet",
-          "caught": "partial",
-          "cvss": "9.8 (v3.0)"
-        },
-        {
-          "cve": "CVE-2024-29007",
-          "rule": null,
-          "caught": false,
-          "cvss": "7.3 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-29007",
-          "rule": null,
-          "caught": false,
-          "cvss": "7.3 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-29415",
-          "rule": "mongodb-security/no-unsafe-query",
-          "caught": true,
-          "cvss": "8.1 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-29415",
-          "rule": null,
-          "caught": false,
-          "cvss": "8.1 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-922",
@@ -2844,29 +2407,6 @@
         }
       ],
       "cves": []
-    },
-    {
-      "cwe": "CWE-941",
-      "name": "Incorrectly Specified Destination in a Communication Channel",
-      "owasp": [
-        "A07:2025"
-      ],
-      "top25": false,
-      "rules": [],
-      "cves": [
-        {
-          "cve": "CVE-2024-29415",
-          "rule": "mongodb-security/no-unsafe-query",
-          "caught": true,
-          "cvss": "8.1 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-29415",
-          "rule": null,
-          "caught": false,
-          "cvss": "8.1 (v3.1)"
-        }
-      ]
     },
     {
       "cwe": "CWE-942",
@@ -3092,52 +2632,10 @@
           "cvss": "9.1 (v3.1)"
         },
         {
-          "cve": "CVE-2019-10744",
-          "rule": null,
-          "caught": false,
-          "cvss": "9.1 (v3.1)"
-        },
-        {
-          "cve": "CVE-2021-44906",
-          "rule": null,
-          "caught": false,
-          "cvss": "9.8 (v3.1)"
-        },
-        {
           "cve": "CVE-2022-24999",
           "rule": null,
           "caught": false,
           "cvss": "7.5 (v3.1)"
-        },
-        {
-          "cve": "CVE-2023-26136",
-          "rule": "browser-security/no-innerhtml",
-          "caught": "partial",
-          "cvss": "9.8 (v3.1)"
-        },
-        {
-          "cve": "CVE-2023-26136",
-          "rule": null,
-          "caught": false,
-          "cvss": "9.8 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-21505",
-          "rule": "browser-security/no-permissive-cors",
-          "caught": true,
-          "cvss": "7.5 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-21505",
-          "rule": "express-security/no-permissive-cors",
-          "caught": true,
-          "cvss": "7.5 (v3.1)"
-        },
-        {
-          "cve": "CVE-2024-21512",
-          "rule": "node-security/no-ssrf",
-          "caught": true,
-          "cvss": "8.2 (v3.1)"
         }
       ]
     },
@@ -3152,14 +2650,7 @@
           "cvss": 7.5
         }
       ],
-      "cves": [
-        {
-          "cve": "CVE-2023-26115",
-          "rule": null,
-          "caught": false,
-          "cvss": "7.5 (v3.1)"
-        }
-      ]
+      "cves": []
     },
     {
       "cwe": "CWE-1385",

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { cell, findings, issues } from './mapping.mjs';
+import { cell, findings, issues, loadCves, loadRules } from './mapping.mjs';
 import { nvdFact } from '../scripts/reconcile-standards.mjs';
 
 const rule = (id, cwe, cvss = 7) => ({
@@ -129,4 +129,16 @@ test('nvdFact prefers the newest CVSS version and the primary source, drops NVD-
 test('markdown cells escape backslashes before pipes', () => {
   assert.equal(cell('a|b'), 'a\\|b');
   assert.equal(cell('a\\|b'), 'a\\\\\\|b');
+});
+
+// Most of the first 69 claims described a different bug than the CVE they cited. This catches
+// those naming a rule; a gap claim (rule null) still needs someone to read the CVE.
+test('no committed CVE claim is rejected, unknown, or filed under an unrelated rule', async () => {
+  const bad = findings(await loadRules(), loadCves()).filter((f) =>
+    ['claim-rule', 'cve-cwe', 'cve-invalid'].includes(f.kind),
+  );
+  assert.deepEqual(
+    bad.map((f) => f.item),
+    [],
+  );
 });
